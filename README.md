@@ -66,5 +66,3 @@ src/
     docker exec -it discord_db_dev psql -U discord_user -d discord_db
     SELECT id, content FROM messages;
 ```
----
-Proyecto escolar de DAM Curso 2025–2026
